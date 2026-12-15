@@ -7,7 +7,7 @@
 #        trusted since its limit depend on the cohort in question (and the cohort is BSd)
 #   -> More trust in CI method now. Best to use for tox asymmetry is profile likelihood.
 # - Fixed ECLIPSE loading
-# - Added "plan" options for choosing Eclipse patients 
+# - Added "plan" options for choosing Eclipse patients
 # - Switched to "python" engine for reading CSV files, a bit more stable...
 
 # Changelog version 1.11 (Released 2019-02-15)
@@ -144,7 +144,7 @@
 import sys
 from tkinter import *
 from modules import MainMenu
-# import cProfile, pstats
+import cProfile, pstats
 
 print(sys.executable)
 print(sys.version)
@@ -155,5 +155,5 @@ root.mainloop()
 
 #cProfile.run('root.mainloop()', "{}.profile".format(__file__))
 #s = pstats.Stats("{}.profile".format(__file__))
-# s.strip_dirs()
-# s.sort_stats("time").print_stats(20)
+#s.strip_dirs()
+#s.sort_stats("time").print_stats(20)
