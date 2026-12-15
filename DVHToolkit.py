@@ -137,7 +137,7 @@
 # - Enrichen the "validate NTCP" menu
 # - Add nested decorator to work in non-numba environments (but give advice to install)
 # - Unit tests ???
-# - Documentation. Documentation. Documentation.
+# - Documentation
 # - Write short note on the software & send to https://f1000research.com/for-authors/article-guidelines/software-tool-articles
 # - In that case the code should be prettified :-) Especially the BS part
 
